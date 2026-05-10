@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Findora - Reverse Search Results</title>
+    <link rel="stylesheet" href="results.css">
+</head>
+<body>
+    <!-- Background with overlay -->
+    <div class="background-overlay"></div>
+    
+    <!-- Navigation Bar -->
+    <nav class="pricora-nav">
+        <div class="nav-container">
+            <div class="logo" id="navLogo">Findora</div>
+          
+
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="header-section">
+            <h1>Reverse Image Search Results</h1>
+            <div id="summary"></div>
+        </div>
+        
+        <div class="search-engines-section">
+            <h2>Search Engines</h2>
+            <div id="links"></div>
+        </div>
+
+        <div class="actions">
+            <button id="openAll">Open All in Tabs</button>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal-overlay" id="signupModal">
+        <div class="signup-modal">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <h2>Create Your Pricora Account</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="submit-btn">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="results.js"></script>
+</body>
+</html>
